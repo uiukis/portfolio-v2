@@ -71,15 +71,6 @@ cv:
           - Desenvolvimento de funcionalidades internas e testes de qualidade da plataforma.
           - "Stack: PHP, Postman"
     Projetos pessoais:
-      - name: Overmind — AI Agent Workspace
-        start_date:
-        end_date: present
-        location: Projeto solo · pessoal
-        summary: Ecossistema próprio de engenharia com IA — concepção, arquitetura e implementação end-to-end.
-        highlights:
-          - Control plane de agentes com runtime Hermes (stdio/SSE), approvals human-in-the-loop e audit trail.
-          - Cockpit 3D em React Three Fiber com kanban, mission control e persistência de missões.
-          - "Stack: NestJS, Next.js, Prisma, R3F, TypeScript"
       - name: Office — Plataforma B2B2C de Assinaturas
         start_date:
         end_date: present
