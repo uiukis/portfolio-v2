@@ -15,29 +15,25 @@ cv:
     Resumo profissional:
       - Full Stack & AI Engineer com 4+ anos entregando aplicações web, APIs e produtos digitais em produção. Atuo end-to-end em **NestJS**, **Next.js**, **TypeScript** e **Prisma** — de dashboards operacionais e integração com legado (SQL Server) a pipelines com IA, agentes, **MCP** e **LLMs** em fluxos reais de negócio. Experiência com arquitetura event-driven (**Kafka**, **BullMQ**), webhooks, e2e com **Playwright** e sistemas enterprise e fintech.
     Experiência profissional:
-      - company: Vidi Tech
-        position: Full Stack & AI Engineer
-        start_date: 2026-05
+      - company: Cerus Bank
+        position: Dev Full Stack & AI Engineer
+        start_date: 2026-08
         end_date: present
-        location: Fortaleza, CE (Híbrido)
-        summary: Freelance
         highlights:
-          - Desenvolvimento do ecossistema backend e web com APIs REST, dashboards admin e integrações do produto.
-          - Gateway Pix multi-provider (Firebanking, SAQ, Simpay) com api-core stateless, webhooks cash-in/out e processamento assíncrono com filas.
-          - Auth multi-tenant, fluxos financeiros e tratamento de falhas em ambiente de alta confiabilidade.
-          - "Stack: NestJS, BullMQ, Prisma, PostgreSQL, Next.js, TypeScript"
+          - Desenvolvimento da API NestJS e da interface Angular para a operação de receita garantida e crédito condominial.
+          - Relatórios financeiros em Excel e PDF com processamento assíncrono via RabbitMQ e armazenamento em S3.
+          - Piloto da Conta Cerus para centralizar a autenticação dos colaboradores e integrar o login do Service Desk.
+          - "Stack: NestJS, Angular, RabbitMQ, PostgreSQL, S3"
       - company: s4S — Fábrica de Software
         position: Full Stack & AI Engineer
-        start_date: 2025-08
-        end_date: present
+        date: Ago 2025
         location: Fortaleza, CE (Híbrido)
         summary: Freelance
         highlights:
-          - Entrega full stack em projetos enterprise com NestJS (use-cases + Prisma) e Next.js com contratos REST documentados (Swagger).
-          - "Mútua-360: integração com legado SQL Server, 19 repositórios, 37 consumers Kafka e pipeline de análise documental com IA."
-          - Integrações com agentes de IA, MCP e LLMs em automações e fluxos operacionais.
-          - Participação em definições de arquitetura, padrões de código e revisões técnicas em ecossistema multi-repo.
-          - "Stack: NestJS, Next.js, Kafka, Prisma, Playwright, TypeScript"
+          - Atuação em projetos de clientes, com entregas full stack, integrações e automação com IA.
+          - "Mútua: modernização do CIAP, com serviços NestJS integrados ao legado SQL Server (19 repositórios), processamento de benefícios com Kafka (37 consumers) e pipeline de análise documental com IA."
+          - "Vidi Tech (desde Mai 2026): gateway Pix multi-provider (Firebanking, SAQ, Simpay) com filas assíncronas, webhooks multi-tenant e dashboards para a operação financeira."
+          - "Stack: NestJS, Next.js, Kafka, BullMQ, Prisma"
       - company: Cometa Supermercados
         position: Analista de Desenvolvimento de Sistemas
         start_date: 2023-07
@@ -82,17 +78,15 @@ cv:
           - "Stack: NestJS, Next.js, Prisma, PostgreSQL, TypeScript"
     Projetos em clientes:
       - name: Mútua-360 — Modernização CIAP
-        start_date: 2025-08
-        end_date: present
+        date: Ago 2025
         location: s4S · cliente enterprise
         summary: Plataforma de mutualismo CREA entregue no ecossistema S4S.
         highlights:
           - 19 repositórios, 7 backends NestJS e integração com legado SQL Server.
           - 37 consumers Kafka e pipeline de análise documental com IA.
       - name: Vidi — Pix Gateway
-        start_date: 2026-05
-        end_date: present
-        location: Vidi Tech · fintech
+        date: Mai 2026
+        location: s4S · cliente fintech
         summary: Gateway Pix multi-provider em produção.
         highlights:
           - Api-core stateless, webhooks cash-in/out e filas assíncronas (Firebanking, SAQ, Simpay).
@@ -108,7 +102,7 @@ cv:
         highlights:
     Tecnologias:
       - label: Frontend
-        details: React, Next.js, Tailwind CSS
+        details: React, Next.js, Angular, Tailwind CSS
       - label: Backend
         details: NestJS, Node.js, REST, Swagger
       - label: Mobile
@@ -116,7 +110,7 @@ cv:
       - label: Dados
         details: PostgreSQL, Prisma, SQL Server, Oracle
       - label: Async / integração
-        details: Kafka, BullMQ, webhooks
+        details: Kafka, BullMQ, RabbitMQ, webhooks
       - label: IA
         details: Agentes, MCP, LLMs, pipelines documentais
       - label: Qualidade

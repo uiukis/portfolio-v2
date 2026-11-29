@@ -5,13 +5,13 @@ import { useI18n } from "@/providers/i18n-provider";
 
 const START = 2021;
 const END = 2027;
-// Decimal years taken from the periods in the dictionaries. Cerus Bank only says "current", so its start is an editorial estimate.
+// Decimal years taken from the periods in the dictionaries. Cerus Bank started in August 2026 (confirmed by the author).
 const spans: Record<string, [number, number]> = {
   "Rodobank": [2021.08, 2021.33],
   "Reali Imobiliária": [2021.92, 2023.4],
   "Cometa Supermercados": [2023.5, 2025.55],
   "s4S": [2025.58, 2026.4],
-  "Cerus Bank": [2026.4, END],
+  "Cerus Bank": [2026.58, END],
 };
 const years = Array.from({ length: END - START + 1 }, (_, i) => START + i);
 const pct = (year: number) => `${((year - START) / (END - START)) * 100}%`;
