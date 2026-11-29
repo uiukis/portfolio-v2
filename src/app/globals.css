@@ -976,3 +976,33 @@ html[data-cover]::after { content: ""; position: fixed; inset: 0; z-index: 99; b
   .chart-bar em, .chart-bar[data-flip="true"] em { display: block; left: 0; right: auto; top: -15px; font-size: .64rem; line-height: 14px; }
   .chart-bar[data-flip="true"] em { left: auto; right: 0; }
 }
+
+/* The agent that built the page keeps you company. */
+.agent { position: fixed; z-index: 45; left: 0; top: 0; display: flex; align-items: flex-start; gap: 4px; cursor: pointer; text-align: left; will-change: transform; }
+.agent svg { width: 22px; height: 26px; flex: none; fill: var(--foreground); stroke: var(--background); stroke-width: 2; rotate: var(--lean, 0deg); filter: drop-shadow(0 6px 10px #0009); }
+.agent-bubble { margin-top: 18px; max-width: min(260px, 68vw); padding: 5px 12px; border-radius: 4px 14px 14px 14px; background: var(--accent); color: var(--background); font: 600 .72rem/1.45 var(--font-geist-mono), monospace; }
+.agent-bubble i { display: inline-block; width: .55em; height: .14em; margin-left: 2px; background: currentColor; }
+html[data-build="pending"] .agent, html[data-intro="playing"] .agent { visibility: hidden; }
+@media (prefers-reduced-motion: no-preference) {
+  .agent-bubble i { animation: agent-caret 1s steps(1) infinite; }
+  .hero-letter { transition: translate .45s cubic-bezier(.2, 1.6, .4, 1), rotate .55s cubic-bezier(.2, 1.4, .4, 1), color .3s; }
+}
+@keyframes agent-caret { 50% { opacity: 0; } }
+@media (max-width: 899px) {
+  .agent-bubble { animation: agent-hide .5s 4s forwards; }
+}
+@keyframes agent-hide { to { opacity: 0; visibility: hidden; } }
+.hero-display { cursor: pointer; user-select: none; }
+.palette-input { width: 100%; margin-top: 14px; padding: 11px 14px; border-radius: 10px; border: 1px solid var(--border-hover); background: transparent; color: var(--foreground); font: .9rem var(--font-geist-mono), monospace; }
+.palette-list { margin-top: 10px; max-height: 46svh; overflow-y: auto; }
+.palette-list button { width: 100%; padding: 9px 14px; border-radius: 8px; text-align: left; font-size: .9rem; color: var(--muted); cursor: pointer; }
+.palette-list [aria-selected="true"] button { background: var(--accent); color: var(--background); }
+/* Marks assembled from particles. */
+.particles { position: absolute; inset: 0; z-index: 5; width: 100%; height: 100%; pointer-events: none; }
+.contact-mark { position: absolute; right: max(2vw, calc(50% - 36rem)); top: 50%; width: min(40vw, 460px); aspect-ratio: 1; translate: 0 -50%; pointer-events: none; }
+@media (max-width: 899px) { .contact-mark { display: none; } }
+@media (prefers-reduced-motion: reduce) { .contact-mark { display: none; } }
+
+html:has(.build-blueprint) .agent { visibility: hidden; }
+.project-stage .project-frame { transition: opacity .6s, filter .6s; }
+.project-stage[data-assembling] .project-frame { opacity: .12; filter: blur(3px); }

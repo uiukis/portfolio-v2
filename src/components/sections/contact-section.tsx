@@ -9,6 +9,7 @@ export function ContactSection() {
   const { t } = useI18n();
   return (
     <section id="contact" className="contact-studio" aria-labelledby="contact-heading">
+      <div className="contact-mark" data-particles="mark" aria-hidden="true" />
       <MotionScene stagger className="mx-auto max-w-6xl px-4 md:px-6">
         <p data-scene-part className="mb-5 text-sm text-accent">{t.contact.label}</p>
         <h2 data-scene-part id="contact-heading">{t.contact.title}</h2>

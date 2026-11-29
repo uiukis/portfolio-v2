@@ -9,6 +9,9 @@ import { SectionAtmosphere } from "@/components/effects/section-atmosphere";
 import { ScrollChoreography } from "@/components/effects/scroll-choreography";
 import { CursorLabel } from "@/components/effects/cursor-label";
 import { SoundToggle } from "@/components/effects/sound-toggle";
+import { AgentCompanion } from "@/components/effects/agent-companion";
+import { HeroMagnet } from "@/components/effects/hero-magnet";
+import { ParticleReveal } from "@/components/effects/particle-reveal";
 import { PageBuild } from "@/components/effects/page-build";
 import { PageLoader } from "@/components/effects/page-loader";
 import { HeroSection } from "@/components/sections/hero-section";
@@ -44,6 +47,9 @@ export function HomePageContent() {
     <>
       <PageLoader />
       <PageBuild />
+      <AgentCompanion />
+      <HeroMagnet />
+      <ParticleReveal />
       <ScrollProgress />
       <CursorLabel />
       <SoundToggle />
