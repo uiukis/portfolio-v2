@@ -29,6 +29,7 @@ const easyCardsLettering = localFont({ src: "../../fonts/LuckiestGuy.ttf", displ
 const demos: Partial<Record<ProjectId, string>> = {
   nook: "/projects/nook-demo.mp4",
   easycards: "/projects/easy-cards.mp4",
+  atol: "/projects/atol.mp4",
   turno: "/projects/turno.mp4",
 };
 
@@ -83,7 +84,7 @@ export function SystemsSection() {
                                 src={image.src}
                                 alt={image.alt}
                                 width={id === "nook" ? 1080 : 800}
-                                height={id === "nook" ? 467 : id === "turno" ? 450 : 448}
+                                height={id === "nook" ? 467 : id === "atol" || id === "turno" ? 450 : 448}
                                 className="project-stage-image"
                                 sizes="(max-width: 767px) 90vw, 610px"
                               />
@@ -97,11 +98,11 @@ export function SystemsSection() {
                                   <Image src="/projects/nook-icon.svg" alt="" width={1024} height={1024} unoptimized />
                                   <span className="project-brand-nook">Nook</span>
                                 </>
-                              ) : id === "turno" ? (
+                              ) : id === "atol" || id === "turno" ? (
                                 <>
-                                  <Image src="/projects/turno-logo.svg" alt="" width={400} height={400} unoptimized />
-                                  <span className="project-brand-turno">turno</span>
-                                  <span className="project-brand-beta">beta</span>
+                                  <Image src={`/projects/${id}-logo.svg`} alt="" width={400} height={400} unoptimized />
+                                  <span className="project-brand-pixel">{id}</span>
+                                  {id === "atol" && <span className="project-brand-beta">beta</span>}
                                 </>
                               ) : (
                                 <>

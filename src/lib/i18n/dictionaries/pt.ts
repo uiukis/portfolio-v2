@@ -294,12 +294,20 @@ export const pt: Dictionary = {
     "description": "Fichários digitais, lista de desejo, sugestões de troca e perfis de colecionadores. O painel da equipe reúne leilões, consignações, permissões e repasses."
 },
 {
+    "id": "atol",
+    "title": "Atol",
+    "category": "AI tooling · macOS · Pixel art",
+    "ownership": "Projeto próprio · nasceu como Turno · em beta",
+    "impact": "Cada agente é um boneco. Dá para ver quem trabalha e quem espera você.",
+    "description": "App nativo para macOS que transforma sessões do Claude Code, Codex e Cursor num mundo em pixel art: cada pasta é uma ilha, cada conversa é um prédio. Reúne quadro de tarefas, conversa, diff e entrega até o PR, e abre novos agentes em worktrees próprios."
+},
+{
     "id": "turno",
     "title": "Turno",
-    "category": "AI tooling · Pixel art",
-    "ownership": "Projeto próprio · agentes locais · em beta",
-    "impact": "Cada agente ocupa uma mesa. Cada tarefa tem um responsável.",
-    "description": "Escritório em pixel art conectado a ferramentas locais de IA. Conversas por agente, quadro de missões e acompanhamento visual da atividade."
+    "category": "Escritório virtual · Tempo real",
+    "ownership": "Projeto próprio · no navegador",
+    "impact": "O escritório do time, vivo: chegou perto, conversa.",
+    "description": "Escritório virtual em pixel art. O time entra por um link de convite, anda pelo prédio e conversa por texto, voz, câmera ou tela com quem está perto. Tempo real por WebSocket, mídia direta entre navegadores com WebRTC e publicação na Cloudflare."
 },
         ],
       },

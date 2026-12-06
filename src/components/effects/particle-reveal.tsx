@@ -6,6 +6,7 @@ import { noise, sample, type Cloud, type Source } from "@/lib/particles";
 const shapes: Record<string, Source> = {
   nook: { kind: "image", src: "/projects/nook-icon.svg", dropTile: true },
   easycards: { kind: "image", src: "/projects/easy-cards-mascot.webp" },
+  atol: { kind: "image", src: "/projects/atol-logo.svg", dropTile: true },
   turno: { kind: "image", src: "/projects/turno-logo.svg", dropTile: true },
   mark: { kind: "mark" },
 };

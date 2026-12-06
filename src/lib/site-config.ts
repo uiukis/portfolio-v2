@@ -18,19 +18,20 @@ export const navHrefs = [
 
 export const capabilityIcons = ["brain", "layers", "network", "plug"] as const;
 
-export const projectIds = ["nook", "easycards", "turno", "mutua", "vidi", "cerus"] as const;
+export const projectIds = ["nook", "easycards", "atol", "turno", "mutua", "vidi", "cerus"] as const;
 
 export type ProjectId = (typeof projectIds)[number];
 
 export const projectGroups = [
-  { key: "personal" as const, projectIds: ["nook", "easycards", "turno"] as const },
+  { key: "personal" as const, projectIds: ["nook", "easycards", "atol", "turno"] as const },
   { key: "client" as const, projectIds: ["cerus", "mutua", "vidi"] as const },
 ] as const;
 
 export const projectStacks: Record<ProjectId, readonly string[]> = {
   nook: ["SwiftUI", "macOS", "Windows", "AI agents"],
   easycards: ["Next.js", "TypeScript", "Supabase", "PWA"],
-  turno: ["Node.js", "Pixel art", "SQLite", "AI agents"],
+  atol: ["Swift", "SpriteKit", "Node.js", "MCP"],
+  turno: ["Node.js", "WebSocket", "WebRTC", "Cloudflare"],
   mutua: ["NestJS", "Kafka", "Prisma", "Docuscan AI", "Next.js"],
   vidi: ["NestJS 11", "BullMQ", "Prisma", "PostgreSQL", "PM2"],
   cerus: ["NestJS 10", "Angular 19", "RabbitMQ", "PostgreSQL", "S3", "PM2"],
@@ -39,10 +40,13 @@ export const projectStacks: Record<ProjectId, readonly string[]> = {
 export const projectLinks: Partial<Record<ProjectId, string>> = {
   nook: "https://nook-notch-beta.vercel.app/",
   easycards: "https://easycardstcg.com.br",
+  atol: "https://atol-site.vercel.app",
+  turno: "https://app.meuturno.workers.dev",
 };
 
 export const projectImages: Partial<Record<ProjectId, { src: string; alt: string }>> = {
   nook: { src: "/projects/nook.webp", alt: "Nook" },
   easycards: { src: "/projects/easy-cards-site.webp", alt: "Easy Cards" },
+  atol: { src: "/projects/atol.webp", alt: "Atol" },
   turno: { src: "/projects/turno.webp", alt: "Turno" },
 };

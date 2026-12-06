@@ -49,3 +49,7 @@ video/**/.hyperframes/
 # Rendered videos and large sources generated for them
 video/**/out/
 video/instagram/assets/*.mp4
+
+# Trechos renderizados a partir dos repositórios do Atol e do Turno
+video/atol/assets/*.mp4
+video/turno/assets/*.mp4

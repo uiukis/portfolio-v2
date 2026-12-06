@@ -2,54 +2,42 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=1280, height=720">
+<meta name="viewport" content="width=1920, height=1080">
 <title>Turno · resumo</title>
 <script src="vendor/gsap.min.js"></script>
 <style>
   @font-face { font-family: "InterB"; src: url("assets/Inter-Bold.ttf"); }
-  body { margin: 0; background: #1b1c28; }
-  #root { position: relative; width: 100%; height: 100%; overflow: hidden; background: #1b1c28; font-family: "InterB"; color: #f6e6d2; }
-  .scene { position: absolute; inset: 0; overflow: hidden; }
-  .full { position: absolute; left: 0; top: 0; display: block; width: 1280px; height: 720px; }
-  .shade { position: absolute; inset: 0; background: #14151fd9; }
-  .center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; }
-  .logo { display: block; width: 190px; height: 190px; }
-  h1 { margin: 0; font-size: 130px; letter-spacing: -.04em; line-height: 1; }
-  .beta { padding: 8px 30px; border-radius: 12px; background: #f0b48a; color: #1b1c28; font-size: 34px; letter-spacing: .12em; }
-  p { margin: 0; font-size: 38px; }
-  .caption { position: absolute; left: 40px; bottom: 40px; padding: 18px 28px; border: 3px solid #f0b48a; border-radius: 14px; background: #1b1c28f2; font-size: 38px; }
+  body { margin: 0; background: #100c24; }
+  #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #100c24; font-family: "InterB"; color: #fff3e2; }
+  .full { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; object-fit: cover; }
+  .wrap { position: absolute; left: 0; right: 0; bottom: 54px; display: flex; justify-content: center; }
+  .caption { padding: 22px 38px; border: 4px solid #ffb27a; border-radius: 20px; background: #1a1232f2; font-size: 46px; letter-spacing: -.01em; white-space: nowrap; }
+  .end { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 44px; background: radial-gradient(90% 80% at 50% 40%, #35225a 0%, #100c24 70%); }
+  .end img { width: 840px; height: 300px; }
+  .end p { margin: 0; font-size: 54px; }
+  .pill { padding: 12px 32px; border-radius: 14px; background: #ffb27a; color: #1a1232; font-size: 36px; letter-spacing: .04em; }
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="turno" data-start="0" data-width="1280" data-height="720" data-duration="10">
-  <section class="scene clip" id="intro" data-start="0" data-duration="2.4" data-track-index="0">
-    <img class="full" id="bg" src="assets/office.jpg" alt="" data-layout-allow-overflow>
-    <div class="shade"></div>
-    <div class="center" id="brand"><img class="logo" id="logo" src="assets/logo.svg" alt=""><h1>Turno</h1><span class="beta" id="beta">EM BETA</span></div>
-  </section>
-  <section class="scene clip" id="map" data-start="2.4" data-duration="2.8" data-track-index="0">
-    <img class="full" id="office" src="assets/office.jpg" alt="" data-layout-allow-overflow>
-    <div class="caption" id="c1">Um escritório para os seus agentes</div>
-  </section>
-  <section class="scene clip" id="desks" data-start="5.2" data-duration="2.8" data-track-index="0">
-    <img class="full" id="zoom" src="assets/zoom.jpg" alt="" data-layout-allow-overflow>
-    <div class="caption" id="c2">Cada mesa abre a sua conversa</div>
-  </section>
-  <section class="scene clip" id="end" data-start="8" data-duration="2" data-track-index="0">
-    <div class="center" id="final"><img class="logo" src="assets/logo.svg" alt=""><h1>Turno</h1><p>Agentes locais em pixel art</p><span class="beta">EM BETA</span></div>
-  </section>
+<div id="root" data-composition-id="turno" data-start="0" data-width="1920" data-height="1080" data-duration="25.5">
+  <video id="v0" class="clip full" src="assets/t1.mp4" data-start="0" data-duration="6.5" data-track-index="0" muted playsinline></video>
+  <video id="v1" class="clip full" src="assets/t2.mp4" data-start="6.5" data-duration="3" data-track-index="0" muted playsinline></video>
+  <video id="v2" class="clip full" src="assets/t3.mp4" data-start="9.5" data-duration="4" data-track-index="0" muted playsinline></video>
+  <video id="v3" class="clip full" src="assets/t4.mp4" data-start="13.5" data-duration="3" data-track-index="0" muted playsinline></video>
+  <video id="v4" class="clip full" src="assets/t5.mp4" data-start="16.5" data-duration="3" data-track-index="0" muted playsinline></video>
+  <video id="v5" class="clip full" src="assets/t6.mp4" data-start="19.5" data-duration="3" data-track-index="0" muted playsinline></video>
+  <video id="v6" class="clip full" src="assets/t7.mp4" data-start="22.5" data-duration="3" data-track-index="0" muted playsinline></video>
+  <div class="clip wrap" id="w0" data-start="6.5" data-duration="3" data-track-index="1"><div class="caption" id="c0">O time inteiro no mesmo prédio, ao vivo</div></div>
+  <div class="clip wrap" id="w1" data-start="9.5" data-duration="4" data-track-index="1"><div class="caption" id="c1">Chegou perto, conversa: voz, câmera e tela</div></div>
+  <div class="clip wrap" id="url" data-start="23.1" data-duration="2.4" data-track-index="1"><span class="pill" id="pill">NO NAVEGADOR · app.meuturno.workers.dev</span></div>
 </div>
 <script>
   const tl = gsap.timeline({ paused: true });
-  tl.fromTo("#bg", { scale: 1.25 }, { scale: 1.05, duration: 2.4, ease: "none" }, 0);
-  tl.fromTo("#brand h1", { y: 50, scale: .85 }, { y: 0, scale: 1, duration: .6, ease: "back.out(1.6)" }, 0);
-  tl.fromTo("#logo", { y: -90, rotation: -18 }, { y: 0, rotation: 0, duration: .65, ease: "back.out(2)" }, 0);
-  tl.fromTo("#beta", { scale: 0, rotation: -14 }, { scale: 1, rotation: -4, duration: .5, ease: "back.out(2.2)" }, .6);
-  tl.fromTo("#office", { scale: .82, y: 60 }, { scale: 1.04, y: 0, duration: 2.8, ease: "power2.out" }, 2.4);
-  tl.fromTo("#c1", { x: -700, opacity: 0 }, { x: 0, opacity: 1, duration: .5, ease: "power3.out" }, 2.7);
-  tl.fromTo("#zoom", { scale: 1.18, x: 90 }, { scale: 1, x: -20, duration: 2.8, ease: "power1.inOut" }, 5.2);
-  tl.fromTo("#c2", { x: -700, opacity: 0 }, { x: 0, opacity: 1, duration: .5, ease: "power3.out" }, 5.45);
-  tl.fromTo("#final", { scale: .85, opacity: 0 }, { scale: 1, opacity: 1, duration: .55, ease: "back.out(1.5)" }, 8.05);
+  tl.fromTo("#c0", { y: 70, opacity: 0 }, { y: 0, opacity: 1, duration: .4, ease: "back.out(1.7)" }, 6.60);
+  tl.to("#c0", { y: 30, opacity: 0, duration: .22, ease: "power2.in" }, 9.26);
+  tl.fromTo("#c1", { y: 70, opacity: 0 }, { y: 0, opacity: 1, duration: .4, ease: "back.out(1.7)" }, 9.60);
+  tl.to("#c1", { y: 30, opacity: 0, duration: .22, ease: "power2.in" }, 13.26);
+  tl.fromTo("#pill", { scale: 0 }, { scale: 1, duration: .45, ease: "back.out(2.2)" }, 23.15);
   window.__timelines = window.__timelines || {};
   window.__timelines["turno"] = tl;
 </script>

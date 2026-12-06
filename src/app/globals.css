@@ -924,7 +924,7 @@ html[data-cover]::after { content: ""; position: fixed; inset: 0; z-index: 99; b
 .build-cursor-tag { position: absolute; left: 14px; top: 18px; padding: 0 7px; border-radius: 8px; background: var(--accent); color: var(--background); font-weight: 600; }
 @media (max-width: 767px) { .build-hud { display: none; } }
 
-.project-brand-turno { color: #f6e6d2; font: 700 clamp(1.1rem, 1.9vw, 1.45rem)/1.2 var(--font-geist-mono), monospace; letter-spacing: -.04em; text-shadow: 2px 3px 0 #1b1c28; }
+.project-brand-pixel { color: #f6e6d2; font: 700 clamp(1.1rem, 1.9vw, 1.45rem)/1.2 var(--font-geist-mono), monospace; letter-spacing: -.04em; text-shadow: 2px 3px 0 #1b1c28; }
 .project-brand-beta { align-self: center; margin-top: -2px; padding: 1px 9px; border-radius: 6px; background: #f0b48a; color: #1b1c28; font: 700 .68rem/1.5 var(--font-geist-mono), monospace; text-transform: uppercase; letter-spacing: .1em; }
 .project-note { padding-top: 18px; border-top: 1px solid var(--border); font-size: .875rem; color: var(--muted-foreground); }
 
@@ -936,7 +936,7 @@ html[data-cover]::after { content: ""; position: fixed; inset: 0; z-index: 99; b
 
 /* Capabilities follow the same hairline language as the rest of the page. */
 .capability { padding: 30px 0 34px; border-top: 1px solid var(--border-hover); }
-.project-brand:has(.project-brand-turno) img { width: clamp(48px, 6vw, 76px); }
+.project-brand:has(.project-brand-pixel) img { width: clamp(48px, 6vw, 76px); }
 
 /* Tighter vertical rhythm: less empty space between blocks. */
 .project-story-featured { padding-block: 22px; }
