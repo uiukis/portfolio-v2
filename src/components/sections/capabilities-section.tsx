@@ -33,6 +33,9 @@ export function CapabilitiesSection() {
           return (
             <MotionScene key={i} className="h-full">
                 <article className="capability group h-full">
+                  <p className="cap-index" aria-hidden="true">
+                    ( {String(i + 1).padStart(2, "0")} — {String(t.capabilities.items.length).padStart(2, "0")} )
+                  </p>
                   <div className="mb-5 flex items-center gap-4">
                     <div
                       className="cap-icon flex h-10 w-10 items-center justify-center rounded-full bg-white/[0.06] text-accent transition-colors group-hover:bg-white/[0.1]"

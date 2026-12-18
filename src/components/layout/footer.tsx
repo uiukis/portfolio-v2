@@ -70,6 +70,11 @@ export function Footer() {
       <p className="mx-auto max-w-6xl px-6 text-center text-xs text-muted-foreground">
         © {year} {siteConfig.name}. <AnimatedText text={t.footer.builtWith} />
       </p>
+
+      {/* Oversized wordmark, cropped at the bottom edge (inspired by jishnu-mondal.web.app). */}
+      <div className="footer-wordmark" aria-hidden="true">
+        {siteConfig.name.split(" ")[0]}
+      </div>
     </motion.footer>
   );
 }

@@ -1006,3 +1006,13 @@ html[data-build="pending"] .agent, html[data-intro="playing"] .agent { visibilit
 html:has(.build-blueprint) .agent { visibility: hidden; }
 .project-stage .project-frame { transition: opacity .6s, filter .6s; }
 .project-stage[data-assembling] .project-frame { opacity: .12; filter: blur(3px); }
+
+/* Numbered capability cards and cropped footer wordmark. */
+.cap-index { margin-bottom: 14px; font-family: var(--font-geist-mono), monospace; font-size: .72rem; letter-spacing: .12em; color: var(--accent); }
+.footer-wordmark {
+  margin-top: 1.5rem; overflow: hidden; height: clamp(4rem, 16vw, 13rem);
+  text-align: center; white-space: nowrap; user-select: none;
+  font-weight: 800; letter-spacing: -.05em; line-height: .8; text-transform: uppercase;
+  font-size: clamp(6rem, 26vw, 24rem);
+  color: transparent; -webkit-text-stroke: 1px color-mix(in srgb, var(--foreground) 22%, transparent);
+}
