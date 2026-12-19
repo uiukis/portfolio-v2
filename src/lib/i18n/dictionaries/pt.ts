@@ -309,6 +309,22 @@ export const pt: Dictionary = {
     "impact": "O escritório do time, vivo: chegou perto, conversa.",
     "description": "Escritório virtual em pixel art. O time entra por um link de convite, anda pelo prédio e conversa por texto, voz, câmera ou tela com quem está perto. Tempo real por WebSocket, mídia direta entre navegadores com WebRTC e publicação na Cloudflare."
 },
+{
+    "id": "folga",
+    "title": "Folga",
+    "category": "Finanças pessoais · IA · MCP",
+    "ownership": "Projeto próprio · cada pessoa roda a sua cópia",
+    "impact": "Saiba quanto dá para gastar hoje e pergunte o resto ao Zeca.",
+    "description": "App de finanças pessoais que puxa contas e transações do Meu Pluggy, mostra a folga por dia até o salário e o que vem pela frente, e conversa com o Zeca, um personagem de IA, sobre os seus próprios dados. Login por passkey (Face ID), banco no Turso, hospedagem na Vercel e um servidor MCP para o Claude consultar direto."
+},
+{
+    "id": "navegio",
+    "title": "Navegio",
+    "category": "SaaS · Agências de turismo",
+    "ownership": "Projeto próprio · multi-tenant · em desenvolvimento",
+    "impact": "Orçamentos, vendas, vouchers e comissões para agências pequenas, isoladas por construção.",
+    "description": "Sistema de gestão para agências de turismo pequenas (receptivo e emissivo). Um banco só, toda tabela com agency_id e row level security, sem service role no app: nem um bug do app vaza dado de outra agência, e testes contra um Postgres de verdade provam isso. Áreas por papel: vendas, financeiro e gestão."
+},
         ],
       },
       {

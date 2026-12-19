@@ -309,6 +309,22 @@ export const en: Dictionary = {
     "impact": "Your team's office, alive: walk up and talk.",
     "description": "A pixel art virtual office. The team joins through an invite link, walks around the building and talks by text, voice, camera or screen share with whoever is nearby. Real time over WebSocket, browser-to-browser media with WebRTC, deployed on Cloudflare."
 },
+{
+    "id": "folga",
+    "title": "Folga",
+    "category": "Personal finance · AI · MCP",
+    "ownership": "Personal project · each person runs their own copy",
+    "impact": "Know how much you can spend today, and ask Zeca the rest.",
+    "description": "A personal finance app that pulls accounts and transactions from Meu Pluggy, shows how much is free per day until payday and what is coming up, and lets you chat with Zeca, an AI persona, about your own data. Passkey login (Face ID), Turso and Vercel hosting, and an MCP server so Claude can query it directly."
+},
+{
+    "id": "navegio",
+    "title": "Navegio",
+    "category": "SaaS · Travel agencies",
+    "ownership": "Personal project · multi-tenant · in development",
+    "impact": "Quotes, sales, vouchers and commissions for small agencies, isolated by design.",
+    "description": "A management system for small travel agencies (inbound and outbound). One database, every table with agency_id and row level security, no service role in the app: even an app bug cannot leak another agency's data, and a test suite against a real Postgres proves it. Role-based areas for sales, finance and management."
+},
         ],
       },
       {

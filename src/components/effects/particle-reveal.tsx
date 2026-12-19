@@ -8,6 +8,8 @@ const shapes: Record<string, Source> = {
   easycards: { kind: "image", src: "/projects/easy-cards-mascot.webp" },
   atol: { kind: "image", src: "/projects/atol-logo.svg", dropTile: true },
   turno: { kind: "image", src: "/projects/turno-logo.svg", dropTile: true },
+  folga: { kind: "image", src: "/projects/folga-logo.svg", dropTile: true },
+  navegio: { kind: "image", src: "/projects/navegio-logo.svg", dropTile: true },
   mark: { kind: "mark" },
 };
 

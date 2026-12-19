@@ -18,12 +18,12 @@ export const navHrefs = [
 
 export const capabilityIcons = ["brain", "layers", "network", "plug"] as const;
 
-export const projectIds = ["nook", "easycards", "atol", "turno", "mutua", "vidi", "cerus"] as const;
+export const projectIds = ["nook", "easycards", "atol", "turno", "folga", "navegio", "mutua", "vidi", "cerus"] as const;
 
 export type ProjectId = (typeof projectIds)[number];
 
 export const projectGroups = [
-  { key: "personal" as const, projectIds: ["nook", "easycards", "atol", "turno"] as const },
+  { key: "personal" as const, projectIds: ["nook", "easycards", "atol", "turno", "folga", "navegio"] as const },
   { key: "client" as const, projectIds: ["cerus", "mutua", "vidi"] as const },
 ] as const;
 
@@ -32,6 +32,8 @@ export const projectStacks: Record<ProjectId, readonly string[]> = {
   easycards: ["Next.js", "TypeScript", "Supabase", "PWA"],
   atol: ["Swift", "SpriteKit", "Node.js", "MCP"],
   turno: ["Node.js", "WebSocket", "WebRTC", "Cloudflare"],
+  folga: ["Next.js", "TypeScript", "SQLite/Turso", "Passkeys", "MCP"],
+  navegio: ["Next.js 16", "React 19", "Supabase", "RLS", "Vitest"],
   mutua: ["NestJS", "Kafka", "Prisma", "Docuscan AI", "Next.js"],
   vidi: ["NestJS 11", "BullMQ", "Prisma", "PostgreSQL", "PM2"],
   cerus: ["NestJS 10", "Angular 19", "RabbitMQ", "PostgreSQL", "S3", "PM2"],
@@ -49,4 +51,6 @@ export const projectImages: Partial<Record<ProjectId, { src: string; alt: string
   easycards: { src: "/projects/easy-cards-site.webp", alt: "Easy Cards" },
   atol: { src: "/projects/atol.webp", alt: "Atol" },
   turno: { src: "/projects/turno.webp", alt: "Turno" },
+  folga: { src: "/projects/folga.webp", alt: "Folga" },
+  navegio: { src: "/projects/navegio.webp", alt: "Navegio" },
 };

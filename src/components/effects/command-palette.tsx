@@ -31,7 +31,7 @@ export function CommandPalette({ open, onOpenChange }: { open: boolean; onOpenCh
   const visit = (href: string) => () => { window.open(href, "_blank", "noopener,noreferrer"); };
 
   const commands = [
-    { label: text.projects, words: "projetos projects nook easy atol turno", run: go("systems") },
+    { label: text.projects, words: "projetos projects nook easy atol turno folga navegio", run: go("systems") },
     { label: text.experience, words: "trajetoria experiencia experience career", run: go("experience") },
     { label: text.capabilities, words: "especialidades capabilities skills", run: go("capabilities") },
     { label: text.contact, words: "contato contact", run: go("contact") },
